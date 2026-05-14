@@ -1,0 +1,179 @@
+class DrawingIcons {
+  static const String assetsPath = 'assets/drawing_icons';
+
+  static const String visualOrder = '$assetsPath/visual_order.svg';
+  static const String arrowLine = '$assetsPath/arrowLine.svg';
+  static const String continuousDrawing = '$assetsPath/continuous_drawing.svg';
+  static const String crossLine = '$assetsPath/crossLine.svg';
+  static const String delete = '$assetsPath/delete.svg';
+  static const String extendedTrendLine = '$assetsPath/extendedTrendLine.svg';
+  static const String fibExpansion = '$assetsPath/fibExpansion.svg';
+  static const String fibFans = '$assetsPath/fibFans.svg';
+  static const String fibRetracement = '$assetsPath/fibRetracement.svg';
+  static const String range = '$assetsPath/range.svg';
+  static const String horizontalLine = '$assetsPath/horizontalLine.svg';
+  static const String horizontalRayLine = '$assetsPath/horizontalRayLine.svg';
+  static const String horizontalTrendLine =
+      '$assetsPath/horizontalTrendLine.svg';
+  static const String lineTypeDashed = '$assetsPath/line_type_dashed.svg';
+  static const String lineTypeDotted = '$assetsPath/line_type_dotted.svg';
+  static const String lineTypeSolid = '$assetsPath/line_type_solid.svg';
+  static const String lineWeight1 = '$assetsPath/line_weight_1.svg';
+  static const String lineWeight2 = '$assetsPath/line_weight_2.svg';
+  static const String lineWeight3 = '$assetsPath/line_weight_3.svg';
+  static const String lineWeight4 = '$assetsPath/line_weight_4.svg';
+  static const String lock = '$assetsPath/lock.svg';
+  static const String magnetModeNormal = '$assetsPath/magnet_mode_normal.svg';
+  static const String magnetModeStrong = '$assetsPath/magnet_mode_strong.svg';
+  static const String magnetModeWeak = '$assetsPath/magnet_mode_weak.svg';
+  static const String paintColor = '$assetsPath/paint_color.svg';
+  static const String parallelChannel = '$assetsPath/parallelChannel.svg';
+  static const String priceLine = '$assetsPath/priceLine.svg';
+  static const String rayLine = '$assetsPath/rayLine.svg';
+  static const String rectangle = '$assetsPath/rectangle.svg';
+  static const String trendAngle = '$assetsPath/trendAngle.svg';
+  static const String trendLine = '$assetsPath/trendLine.svg';
+  static const String unlock = '$assetsPath/unlock.svg';
+  static const String verticalLine = '$assetsPath/verticalLine.svg';
+  static const String measure = '$assetsPath/measure.svg';
+  static const String priceRange = '$assetsPath/price_range.svg';
+  static const String dateRange = '$assetsPath/date_range.svg';
+  static const String priceDateRange = '$assetsPath/date_price_range.svg';
+  static const String drawingModeOn =
+      '$assetsPath/continuous_drawing_locked.svg';
+  static const String drawingModeOff = '$assetsPath/continuous_drawing.svg';
+  static const String circle = '$assetsPath/circle.svg';
+  static const String triangle = '$assetsPath/triangle.svg';
+  static const String crosshair = '$assetsPath/crosshair.svg';
+  static const String zoomIn = '$assetsPath/zoom_in.svg';
+  static const String zoomOut = '$assetsPath/zoom_out.svg';
+  static const String resetView = '$assetsPath/reset_view.svg';
+  static const String longPosition = '$assetsPath/long_position.svg';
+  static const String shortPosition = '$assetsPath/short_position.svg';
+  static const String brush = '$assetsPath/brush.svg';
+  static const String eyeStarOff = '$assetsPath/eye_star_off.svg';
+  static const String eyeStarOn = '$assetsPath/eye_star.svg';
+  static const String path = '$assetsPath/path.svg';
+  static const String indicators = '$assetsPath/indicators.svg';
+  static const String alarmAdd = '$assetsPath/alarm_add.svg';
+  static const String colorFill = '$assetsPath/color-fill.svg';
+  static const String alarm = '$assetsPath/alarm.svg';
+  static const String borderColor = '$assetsPath/border-color.svg';
+}
+
+class CoinAlarmIcons {
+  static const String assetsPath = 'assets/icons';
+
+  static const String alarmTick = '$assetsPath/alarm-tick.svg';
+  static const String chartRealtime = '$assetsPath/chart-realtime.svg';
+  static const String devices = '$assetsPath/devices.svg';
+  static const String watchlistsFeature = '$assetsPath/watchlists-feature.svg';
+
+  static const String chartDrawings = '$assetsPath/chart-drawings.svg';
+  static const String systemTheme = '$assetsPath/system-theme.svg';
+  static const String moon = '$assetsPath/moon.svg';
+  static const String sun = '$assetsPath/sun.svg';
+  static const String mailUser = '$assetsPath/mail-user.svg';
+  static const String crown = '$assetsPath/crown.svg';
+  static const String globe = '$assetsPath/globe.svg';
+  static const String home = '$assetsPath/home.svg';
+  static const String homeFill = '$assetsPath/home-fill.svg';
+  static const String settings = '$assetsPath/settings.svg';
+  static const String logout = '$assetsPath/logout.svg';
+
+  static const String errorCircle = '$assetsPath/error-circle.svg';
+  static const String download = '$assetsPath/download.svg';
+  static const String checkCircle = '$assetsPath/check-circle.svg';
+  static const String infoCircle = '$assetsPath/info-circle.svg';
+  static const String check = '$assetsPath/check.svg';
+  static const String chevronDown = '$assetsPath/gchevron-down.svg';
+  static const String close = '$assetsPath/x-close.svg';
+
+  static const String search = '$assetsPath/search.svg';
+  static const String searchFill = '$assetsPath/search-fill.svg';
+
+  static const String logIn = '$assetsPath/login.svg';
+  static const String mail = '$assetsPath/mail.svg';
+  static const String lock = '$assetsPath/lock.svg';
+  static const String unlock = '$assetsPath/unlock.svg';
+  static const String eye = '$assetsPath/eye.svg';
+  static const String eyeOff = '$assetsPath/eye-off.svg';
+  static const String user = '$assetsPath/user.svg';
+  static const String userAdd = '$assetsPath/user-plus.svg';
+  static const String clock = '$assetsPath/clock.svg';
+  static const String news = '$assetsPath/news.svg';
+  static const String analysis = '$assetsPath/analysis.svg';
+  static const String chevronRight = '$assetsPath/gchevron-right.svg';
+  static const String chevronLeft = '$assetsPath/gchevron-left.svg';
+  static const String chevronUp = '$assetsPath/gchevron-up.svg';
+  static const String refresh = '$assetsPath/refresh.svg';
+  static const String delete = '$assetsPath/delete.svg';
+  static const String camera = '$assetsPath/camera.svg';
+  static const String copy = '$assetsPath/copy.svg';
+  static const String layerPlus = '$assetsPath/layer-plus.svg';
+  static const String theme = '$assetsPath/theme.svg';
+  static const String bell = '$assetsPath/bell.svg';
+  static const String bellFill = '$assetsPath/bell-fill.svg';
+  static const String bellRing = '$assetsPath/bell-ring.svg';
+  static const String bellRingFill = '$assetsPath/bell-ring-fill.svg';
+  static const String bank = '$assetsPath/bank.svg';
+  static const String marketType = '$assetsPath/market-type.svg';
+  static const String plus = '$assetsPath/plus.svg';
+  static const String plusCircle = '$assetsPath/plus-circle.svg';
+  static const String terms = '$assetsPath/terms.svg';
+  static const String privacy = '$assetsPath/privacy.svg';
+  static const String history = '$assetsPath/history.svg';
+  static const String helpCircle = '$assetsPath/help-circle.svg';
+  static const String receipt = '$assetsPath/receipt.svg';
+  static const String coinsStack = '$assetsPath/coin-stack.svg';
+  static const String launchUrl = '$assetsPath/launch-url.svg';
+  static const String link = '$assetsPath/link.svg';
+  static const String gift = '$assetsPath/gift.svg';
+  static const String star = '$assetsPath/star.svg';
+  static const String starFill = '$assetsPath/star-fill.svg';
+  static const String hash = '$assetsPath/hash.svg';
+  static const String checkCircleFill = '$assetsPath/check-circle-fill.svg';
+  static const String check2Fill = '$assetsPath/check-2-fill.svg';
+  static const String settings2 = '$assetsPath/settings-2.svg';
+  static const String moreVertical = '$assetsPath/more-vertical.svg';
+  static const String fileStarFill = '$assetsPath/file-star-fill.svg';
+  static const String checkList = '$assetsPath/check-list.svg';
+  static const String alarm = '$assetsPath/alarm.svg';
+  static const String alarmFill = '$assetsPath/alarm-fill.svg';
+  static const String userCircle = '$assetsPath/user-circle.svg';
+  static const String userCircleFill = '$assetsPath/user-circle-fill.svg';
+  static const String rocket = '$assetsPath/rocket.svg';
+  static const String rocketFill = '$assetsPath/rocket-fill.svg';
+  static const String spotCoins = '$assetsPath/spot-coins.svg';
+  static const String spotCoinsFill = '$assetsPath/spot-coins-fill.svg';
+  static const String edit = '$assetsPath/edit.svg';
+  static const google = '$assetsPath/google.svg';
+  static const String listSearch = '$assetsPath/list-search.svg';
+  static const String filter = '$assetsPath/filter.svg';
+  static const String addWatchList = '$assetsPath/add-watchlist.svg';
+  static const String lockFill = '$assetsPath/lock-fill.svg';
+  static const String deleteFill = '$assetsPath/delete-fill.svg';
+  static const String topTickers = '$assetsPath/top-tickers.svg';
+  static const String newListings = '$assetsPath/new-listed.svg';
+  static const String chart = '$assetsPath/chart-page.svg';
+}
+
+class CircleFlagsIcons {
+  static const String assetsPath = 'assets/circle_flags';
+
+  static const String cn = '$assetsPath/CN.svg';
+  static const String de = '$assetsPath/DE.svg';
+  static const String es = '$assetsPath/ES.svg';
+  static const String fr = '$assetsPath/FR.svg';
+  static const String it = '$assetsPath/IT.svg';
+  static const String jp = '$assetsPath/JP.svg';
+  static const String kr = '$assetsPath/KR.svg';
+  static const String pt = '$assetsPath/PT.svg';
+  static const String ru = '$assetsPath/RU.svg';
+  static const String sa = '$assetsPath/SA.svg';
+  static const String tr = '$assetsPath/TR.svg';
+  static const String us = '$assetsPath/US.svg';
+  static const String vn = '$assetsPath/VN.svg';
+  static const String th = '$assetsPath/TH.svg';
+  static const String ind = '$assetsPath/ID.svg';
+}
